@@ -1,0 +1,8 @@
+vulture tests/ru
+tests/ru/hse/client/test_regressions.py:32: unused attribute 'side_effect' (60% confidence)
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:121: unused attribute 'side_effect' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:101: unused attribute 'side_effect' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:245: unused attribute 'side_effect' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:302: unused attribute 'side_effect' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:560: unused attribute 'side_effect' (60% confidence)
+exit code: 3

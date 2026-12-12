@@ -1,6 +1,5 @@
-"""Эти атрибуты читает сам Mock при вызове настроенного метода."""
+"""Mock читает side_effect при вызове метода, которому он задан."""
 
 from unittest.mock import Mock
 
-Mock.return_value
 Mock.side_effect
