@@ -1,0 +1,5 @@
+# Pytest использует assert как проверку результата внутри тестов.
+assert_used:
+  skips:
+    - "tests/ru/hse/client/Test*.py"
+    - "tests/ru/hse/client/test_*.py"
